@@ -1,0 +1,18 @@
+<header>
+  <div class="logo">
+    <img src="assets/kettel.jpg" alt="Logo">
+  </div>
+
+  <nav [class.open]="mobileMenu">
+    <a routerLink="/achievements">Osiągnięcia</a>
+    <a routerLink="/transformations">Przemiany</a>
+    <a routerLink="/gallery">Galeria</a>
+    <a routerLink="/about">O mnie</a>
+    <a routerLink="/booking">Umów trening</a>
+    <a routerLink="/contact">Kontakt</a>
+  </nav>
+
+  <button class="burger" (click)="mobileMenu = !mobileMenu">
+    <span></span><span></span><span></span>
+  </button>
+</header>

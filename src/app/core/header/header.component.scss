@@ -1,0 +1,75 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #111;
+  color: white;
+  position: relative;
+
+  .logo img {
+    height: 50px;
+  }
+
+  nav {
+    display: flex;
+    gap: 24px;
+
+    a {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      font-weight: 500;
+      transition: opacity .2s;
+
+      &:hover {
+        opacity: 0.7;
+      }
+    }
+  }
+
+  .burger {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    span {
+      display: block;
+      width: 28px;
+      height: 3px;
+      background: white;
+      margin: 5px 0;
+    }
+  }
+}
+
+@media (max-width: 420px) {
+  header {
+    padding: 15px 20px;
+
+    nav {
+      position: absolute;
+      top: 70px;
+      left: 0;
+      right: 0;
+      background: #111;
+      display: none;
+      flex-direction: column;
+      padding: 15px 0;
+      text-align: center;
+
+      &.open {
+        display: flex;
+      }
+
+      a {
+        padding: 10px 0;
+      }
+    }
+
+    .burger {
+      display: block;
+    }
+  }
+}
